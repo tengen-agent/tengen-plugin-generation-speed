@@ -1,0 +1,41 @@
+{
+	"name": "@tengen-agent/tengen-plugin-generation-speed",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"check": "tsc --noEmit",
+		"test": "vitest run",
+		"dev": "tengen-plugin dev",
+		"pack": "tengen-plugin pack",
+		"validate": "tengen-plugin validate",
+		"docs": "tengen-plugin-cli docs",
+		"install:tengen": "vite build && tengen-plugin pack && tengen-plugin-cli add ."
+	},
+	"devDependencies": {
+		"@iconify-json/solar": "^1.2.17",
+		"@iconify/tailwind4": "^1.2.3",
+		"@tailwindcss/vite": "^4.3.5",
+		"@testing-library/react": "^16.3.3",
+		"@testing-library/user-event": "^14.6.13",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"@tengen-agent/plugin-cli": "^0.1.0",
+		"@tengen-agent/plugin-sdk": "^0.1.0",
+		"@tengen-agent/plugin-vite": "^0.1.0",
+		"@tengen-agent/ui": "^0.1.0",
+		"happy-dom": "^20.14.6",
+		"react": "19.1.1",
+		"react-dom": "19.1.1",
+		"tailwindcss": "^4.3.5",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.8",
+		"vitest": "^3.2.7"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/tengen-agent/tengen-plugin-generation-speed.git"
+	}
+}
