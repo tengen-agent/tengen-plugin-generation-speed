@@ -26,9 +26,9 @@ All figures come from the host's generation metrics (`useGenerationMetrics`); th
 ## Development
 
 ```bash
-npm install
-npm run check && npm test && npm run build
-npx tengen-plugin-cli add release/generation-speed-0.2.0.tengenpkg
+pnpm install --frozen-lockfile
+pnpm run check && pnpm run test && pnpm run build
+pnpm exec tengen-plugin-cli add release/generation-speed-0.2.0.tengenpkg
 ```
 
 The speed trend is kept in memory while the card is mounted; it is not persisted.
